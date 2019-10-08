@@ -8,4 +8,4 @@ In order to install them simply type in your Linux terminal the following comman
 user@computer:~$ sudo apt install libcgal-dev libeigen3-dev swig
 ```
 
-You have successfully installed all the toolbox's dependencies :+1:  you can now [install the toolbox](https://github.com/lebrat/3forthOptimalTransport/wiki/Install-the-python-plugin) !
+You have successfully installed all the toolbox's dependencies :+1:  you can now [install the toolbox](https://github.com/lebrat/semiDiscreteCurvling/wiki/Install-the-python-plugin) !
