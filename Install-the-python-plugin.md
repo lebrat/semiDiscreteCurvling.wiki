@@ -5,5 +5,5 @@ conda create -n myenv python=3.7
 ```
 Once your done you can install the python package and its prerequisites with the command:
 ```
-pip install git+https://github.com/lebrat/3forthOptimalTransport
+pip install git+https://github.com/lebrat/semiDiscreteCurvling
 ```
