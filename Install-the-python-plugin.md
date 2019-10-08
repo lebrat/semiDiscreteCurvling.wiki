@@ -3,7 +3,14 @@ This plugin is tested and released for ```python 3.7```, in order not to interfe
 ```
 conda create -n myenv python=3.7
 ```
-Once your done you can install the python package and its prerequisites with the command:
+Once you are done you can install the python package and its prerequisites with the command:
 ```
 pip install git+https://github.com/lebrat/semiDiscreteCurvling
+```
+
+
+Congratulations :tada: you start using the toolbox by launching this [this Notebook](TODO) with the following command :
+
+```console
+user@computer:3forthOptimalTransport$ jupyter-notebook semiDiscreteCurvlingTour.ipynb
 ```
