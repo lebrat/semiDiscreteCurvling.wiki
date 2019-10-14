@@ -12,5 +12,5 @@ pip install git+https://github.com/lebrat/semiDiscreteCurvling
 Congratulations :tada: you start using the toolbox by launching this [this Notebook](https://github.com/lebrat/semiDiscreteCurvling/blob/master/sDCurvlingTour.ipynb) with the following command :
 
 ```console
-user@computer:3forthOptimalTransport$ jupyter-notebook sDCurvlingTour.ipynb
+user@computer:semiDiscreteCurvling$ jupyter-notebook sDCurvlingTour.ipynb
 ```
