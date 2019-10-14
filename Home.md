@@ -1,4 +1,4 @@
 In this wiki you will learn how to :
 * Install the [dependencies](todo) required to deploy the toolbox on your computer.
 * [Install the toolbox](TODO) itself.
-* Learn how to compute semi-discrete optimal transport and **optimize** the position of the line segments by following [this Notebook](TODO).
+* Learn how to compute semi-discrete optimal transport and **optimize** the position of the line segments by following [this Notebook](https://github.com/lebrat/semiDiscreteCurvling/blob/master/sDCurvlingTour.ipynb).
