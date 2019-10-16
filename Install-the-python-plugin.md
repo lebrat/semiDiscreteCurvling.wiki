@@ -5,8 +5,8 @@ conda create -n myenv python=3.7
 ```
 Once you are done you can install the python package and its prerequisites with the command:
 ```console
-pip install git+https://github.com/lebrat/semiDiscreteCurvling
-git clone https://github.com/lebrat/semiDiscreteCurvling
+user@computer:~$ pip install git+https://github.com/lebrat/semiDiscreteCurvling
+user@computer:~$ git clone https://github.com/lebrat/semiDiscreteCurvling
 ```
 
 
